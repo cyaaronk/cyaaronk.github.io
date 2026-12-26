@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#193e34">
+<title>Our Wedding · An Invitation</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: clamp(14px,4vw,56px); background: #193e34; color: #203e32; font-family: Georgia,serif }
+main { width: min(100%,760px); text-align: center; padding: clamp(36px,7vw,78px) 22px; background: radial-gradient(ellipse at top,#fffaf0,#f3e9d6); border: 1px solid #dbc6a0; outline: 1px solid #af9872; outline-offset: -10px; box-shadow: 0 18px 48px #09261d66 }
+.rings { position:relative; height:42px; width:62px; margin:0 auto 34px }
+.rings::before,.rings::after { content:""; position:absolute; width:33px; height:33px; top:3px; border:2px solid #987848; border-radius:50% }
+.rings::before { left:2px } .rings::after { right:2px }
+.label { font: 600 .72rem/1.6 system-ui,sans-serif; letter-spacing:.23em; text-transform:uppercase }
+h1 { margin:24px 0; font-weight:normal; font-size:clamp(3rem,8vw,6rem); line-height:1; letter-spacing:-.06em }
+h1 em { font-weight:normal }
+p { max-width:36ch; margin:0 auto; font-size:1.15rem; line-height:1.6 }
+hr { width:58px; border:0; border-top:1px solid #ac926c; margin:35px auto }
+h2 { font-size:1.4rem; font-weight:normal; margin:0 0 8px }
+.details { font-size:1rem }
+</style>
+<main>
+  <div class="rings" aria-hidden="true"></div>
+  <p class="label">A wedding invitation</p>
+  <h1>Please join <em>us</em></h1>
+  <p>We’re getting married, and we’d love to have you there when we say “I do.”</p>
+  <hr>
+  <h2>The celebration</h2>
+  <p class="details">We’ll share the date, venue, and RSVP details here soon.</p>
+</main>
+</html>
