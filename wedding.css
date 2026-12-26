@@ -1,0 +1,39 @@
+.cover { margin:0; background:#193e34 }
+.cover img { display:block; width:100%; height:auto; max-height:100svh; object-fit:contain }
+* { box-sizing: border-box }
+body { margin:0; background:#193e34; color:#203e32; font-family:Georgia,serif }
+.intro { min-height:100svh; display:grid; align-content:center; justify-items:center; gap:20px; padding:clamp(14px,4vw,56px) }
+.invitation { width: min(100%,760px); text-align: center; padding: clamp(36px,7vw,78px) 22px; background: radial-gradient(ellipse at top,#fffaf0,#f3e9d6); border: 1px solid #dbc6a0; outline: 1px solid #af9872; outline-offset: -10px; box-shadow: 0 18px 48px #09261d66 }
+.rings { position:relative; height:42px; width:62px; margin:0 auto 34px }
+.rings::before,.rings::after { content:""; position:absolute; width:33px; height:33px; top:3px; border:2px solid #987848; border-radius:50% }
+.rings::before { left:2px } .rings::after { right:2px }
+.label { font: 600 .72rem/1.6 system-ui,sans-serif; letter-spacing:.23em; text-transform:uppercase }
+h1 { margin:24px 0; font-weight:normal; font-size:clamp(3rem,8vw,6rem); line-height:1; letter-spacing:-.06em }
+h1 em { font-weight:normal }
+p { max-width:36ch; margin:0 auto; font-size:1.15rem; line-height:1.6 }
+hr { width:58px; border:0; border-top:1px solid #ac926c; margin:35px auto }
+.date { font-size:clamp(1.6rem,4vw,2.2rem) }
+.reservation h2 { margin:0 0 10px; font-size:1.65rem; font-weight:normal }
+.reservation a { display:inline-block; margin-top:18px; padding:12px 24px; background:#193e34; color:#fffaf0; border-radius:3px; text-underline-offset:3px }
+.reservation a:focus-visible { outline:2px solid #193e34; outline-offset:4px }
+.venue-jump { color:#fffaf0; text-underline-offset:4px; padding:6px }
+.venue { padding:clamp(56px,8vw,110px) clamp(22px,6vw,90px); background:#e1e9df }
+.venue-inner { max-width:1080px; margin:auto; display:grid; grid-template-columns:1fr 1.1fr; align-items:center; gap:clamp(28px,5vw,72px) }
+.venue h2 { margin:14px 0; font-size:clamp(2.4rem,5vw,4.25rem); line-height:1.04; font-weight:normal; letter-spacing:-.045em }
+.venue p { margin:0; max-width:46ch }
+.venue h3 { margin:24px 0 4px; font:600 .95rem/1.5 system-ui,sans-serif }
+.venue a { color:inherit; text-underline-offset:4px }
+.venue .directions { display:inline-block; margin-top:24px; padding:12px 20px; background:#193e34; color:white; border-radius:3px }
+.venue iframe { display:block; border:1px solid #aebbac; width:100%; height:clamp(300px,40vw,450px); background:#f5f2e8 }
+@media (max-width:760px) { .venue-inner { grid-template-columns:1fr } }
+.language-switch {
+  position:absolute; top:clamp(12px,2vw,28px); right:clamp(12px,2vw,28px);
+  display:inline-grid; place-items:center; min-height:44px; min-width:64px;
+  padding:8px 16px; border:1px solid #bfae89; border-radius:24px;
+  background:#fffaf0; color:#193e34; text-decoration:none;
+  font:600 1rem/1.4 system-ui,sans-serif;
+}
+.language-switch:hover { background:#eee2cc }
+.language-switch:focus-visible { outline:3px solid #193e34; outline-offset:2px }
+:lang(zh-Hans) .venue h2 { line-height:1.25; letter-spacing:normal }
+.venue h2 small { display:block; margin-top:6px; font:normal 1.15rem/1.5 Georgia,serif }
